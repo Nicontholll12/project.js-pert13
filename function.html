@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function JavaScript</title>
+</head>
+
+<body>
+
+    <script>
+        // contoh function tanpa parameter/argument
+
+        function salam() {
+
+            console.log("Selamat Pagi");
+            document.write("Selamat Pagi");
+        }
+
+        // memanggil function salam
+        salam();
+
+
+        // contoh function dengan parameter/argument
+
+        function salam_nama(nama, alamat) {
+
+            console.log("Selamat Pagi " + nama);
+
+            document.write("<br>Selamat Pagi " + nama);
+
+            document.write("<br>Alamat : " + alamat);
+        }
+
+        // memanggil function salam_nama
+        salam_nama("John", "Jl. Merdeka No. 123");
+
+
+        // function dengan return value
+
+        function hitung_luas_persegi(sisi) {
+
+            let luas = sisi * sisi;
+
+            return luas;
+        }
+
+        // memanggil function hitung_luas_persegi
+        let sisi_persegi = 5;
+
+        let hasil = hitung_luas_persegi(sisi_persegi);
+
+        document.write("<br><br>Luas Persegi : " + hasil);
+    </script>
+
+</body>
+
+</html>
